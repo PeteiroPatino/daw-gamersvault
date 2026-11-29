@@ -1,0 +1,209 @@
+/* Estilos generales */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f3f8;
+    color: #202033;
+    line-height: 1.6;
+}
+
+/* Cabecera */
+header {
+    background-color: #211b3a;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin: 0 0 5px;
+    letter-spacing: 1px;
+}
+
+header p {
+    margin: 0;
+    color: #d7d1ed;
+}
+
+/* Navegación */
+nav {
+    background-color: #151226;
+    padding: 14px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a99af5;
+}
+
+/* Contenido principal */
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    margin-bottom: 25px;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #30265a;
+    margin-top: 0;
+}
+
+/* Presentación */
+.hero {
+    text-align: center;
+    padding: 55px 20px;
+    background-color: #e8e4fa;
+}
+
+.etiqueta {
+    color: #6251a8;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.boton {
+    display: inline-block;
+    background-color: #5542a5;
+    color: white;
+    padding: 11px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.boton:hover {
+    background-color: #40317f;
+}
+
+/* Tarjetas del catálogo */
+.introduccion {
+    margin-top: -8px;
+    color: #626174;
+}
+
+.tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.tarjeta {
+    flex: 1 1 220px;
+    overflow: hidden;
+    border: 1px solid #e0deea;
+    border-radius: 8px;
+    background-color: #faf9fd;
+}
+
+.portada {
+    min-height: 125px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 2rem;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.portada-hollow {
+    background-color: #343c59;
+}
+
+.portada-stardew {
+    background-color: #648b65;
+}
+
+.portada-celeste {
+    background-color: #bd647e;
+}
+
+.portada-minecraft {
+    background-color: #94734f;
+}
+
+.contenido-tarjeta {
+    padding: 17px;
+}
+
+.contenido-tarjeta h3 {
+    margin: 4px 0 8px;
+    color: #30265a;
+}
+
+.contenido-tarjeta p:last-child {
+    margin-bottom: 0;
+}
+
+.genero {
+    margin: 0;
+    color: #6554a7;
+    font-size: 0.72rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Sección acerca de */
+.acerca {
+    background-color: #f8f7fc;
+}
+
+/* Pie de página */
+footer {
+    background-color: #151226;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Adaptación a móviles */
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    section {
+        padding: 17px;
+    }
+
+    .hero h2 {
+        font-size: 1.6rem;
+    }
+}
