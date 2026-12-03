@@ -207,3 +207,10 @@ footer p {
         font-size: 1.6rem;
     }
 }
+
+.etiqueta-novedad {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 0.85rem;
+}
