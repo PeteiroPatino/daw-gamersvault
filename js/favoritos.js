@@ -1,0 +1,1 @@
+console.log("Módulo de favoritos cargado correctamente.");
